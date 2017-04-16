@@ -28,4 +28,4 @@ The output is a large number of *.out files in text format that contain time-ser
 9. Modify the _Maximum Hours to Run_ field to an estimate of the duration of your simulation. Remember that your job will be terminated when this time elapses (time that the job is waiting in the queue does not count though), so it is better to overestimate running time.
 10. Push the **Save and Run Task** button
 11. When the task finishes running, push the **View Output** button.
-12. Download the **outputfile** to your local computer and uncompress. Please note that you will end up with an **output** directory that contains debug and standard error files. Within that directory you can find a subdirectory named after the name of your task that containing input files and output files.
+12. Download the **outputfile** to your local computer and uncompress. Please note that you will end up with an **output** directory that contains debug and standard error files. Within that directory there will be a subdirectory named after your NSG task containing input files and output files.
