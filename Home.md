@@ -24,6 +24,6 @@ The output is a large number of *.out files in text format that contain time-ser
 5. Push the **Select Tool** button and select the _LSNM on Commet_ option
 6. Enter a user-generated identifier for your simulation in the **Description** field
 7. Push the **Select Input Data** button and select the **zipped** file containing input data
-8. Push the **Parameters** button and enter the name of your simulation script (e.g., _script.py_) in the _Enter Main Input Filename_ field.
+8. Push the **Parameters** button and enter the name of the file that describes your simulated experiment (e.g., _script.py_) in the _Enter Main Input Filename_ field.
 9. Modify the _Maximum Hours to Run_ field to an estimate of the duration of your simulation. Remember that your job will be terminated when this time elapses (time that the job is waiting in the queue does not count though), so it is better to overestimate running time.
 10. Push the **Save and Run Task** button
