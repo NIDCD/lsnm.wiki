@@ -1,4 +1,4 @@
-## LSNM (Large-Scale Neural Modeling) simulator (command_line_version) wiki (Brain Imaging and Modeling Section, NIDCD/NIH)
+## LSNM (Large-Scale Neural Modeling) simulator, command_line_version, by the Brain Imaging and Modeling Section, NIDCD/NIH
 
 The LSNM simulator (commmand-line version) can be executed directly on a unix/linux terminal or remotely on the Neuroscience Gateway (NSG) Portal. Please find below instructions for both.
 
