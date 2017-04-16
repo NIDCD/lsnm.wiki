@@ -6,20 +6,22 @@ The LSNM simulator (commmand-line version) can be executed directly on a unix/li
 
 The following syntax should be used:
 
-``python lsnm.py -m model.txt -w weightslist.txt -s script_DMS_198_seconds.py``
+``python lsnm.py -m model.txt -w weightslist.txt -s script.py``
 
 * lsnm.py is the python script that runs the simulation
-
-* model.txt, weightslist.txt, and script_DMS_198_seconds.py are input files and I have provided demos of those in the same repository
-
+* model.txt, weightslist.txt, and script.py are input files and I have provided demos of those in the same repository
 * the file weightlist.txt contains a list of a large number of individual weight files, all contained in the same repository.
-
 * The output is a large number of *.out files in text format that contain time-series of simulated neural and synaptic activity. They are all saved as output files. 
 
 ### Running LSNM on the NSG portal:
 
-1. Push the **Create New Task** button
-
-2. Enter a user-created identifier for your simulation in the **Description** field
-
-3. 
+1. Group all input files (_model.txt_, _weightslist.txt_, _script.py_, and all of the individual _*.w_ files describing connections among modules in your network) into a single folder and compress that folder into a **zip** file.
+2. Log in to your NSG account at [www.nsgportal.org](https://www.nsgportal.org) 
+3. Upload the **zipped** input data file into your working NSG folder's Data subdirectory. 
+4. Push the **Create New Task** button
+5. Push the **Select Tool** button and select the _LSNM on Commet_ option
+6. Enter a user-generated identifier for your simulation in the **Description** field
+7. Push the **Select Input Data** button and select the **zipped** file containing input data
+8. Push the **Parameters** button and enter the name of your simulation script (e.g., _script.py_) in the _Enter Main Input Filename_ field.
+9. Modify the _Maximum Hours to Run_ field to an estimate of the duration of your simulation. Remember that your job will be terminated when this time elapses (time that the job is waiting in the queue does not count though), so it is better to overestimate running time.
+10. Push the **Save and Run Task** button
