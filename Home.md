@@ -25,7 +25,9 @@ The output is a large number of *.out files in text format that contain time-ser
 6. Enter a user-generated identifier for your simulation in the **Description** field
 7. Push the **Select Input Data** button and select the **zipped** file containing input data
 8. Push the **Parameters** button and enter the name of the file that describes your simulated experiment (e.g., _script.py_) in the _Enter Main Input Filename_ field.
-9. Modify the _Maximum Hours to Run_ field to an estimate of the duration of your simulation. Remember that your job will be terminated when this time elapses (time that the job is waiting in the queue does not count though), so it is better to overestimate running time.
-10. Push the **Save and Run Task** button
-11. When the task finishes running, push the **View Output** button.
-12. Download the **outputfile** to your local computer and uncompress. Please note that you will end up with an **output** directory that contains debug and standard error files. Within that directory there will be a subdirectory named after your NSG task containing input files and output files.
+9. Modify the _Maximum Hours to Run_ field to an estimate of the duration of your simulation. Remember that your job will be terminated when this time elapses (time that the job is waiting in the queue does not count though), so it is better to overestimate running time (say, 5-10 hours).
+10. Leave the _Enter subdirectory name_ field empty.
+11. Leave the _Number of nodes_ and _Number of cores_ fields assigned to one. Only one node and one core are needed with the current version of LSNM.
+12. Push the **Save and Run Task** button
+13. When the task finishes running, push the **View Output** button.
+14. Download the **outputfile** to your local computer and uncompress. Please note that you will end up with an **output** directory that contains debug and standard error files. Within that directory there will be a subdirectory named after your NSG task containing input files and output files.
